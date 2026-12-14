@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: ngoga-bmi
-          image: ngoga-bmi:1.0
+          image: ngoga2050/ngoga-bmi:1.0
           imagePullPolicy: IfNotPresent
 
           ports:
