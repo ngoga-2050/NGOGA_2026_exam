@@ -1,0 +1,27 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: ngoga-bmi-deployment
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: ngoga-bmi
+
+  template:
+    metadata:
+      labels:
+        app: ngoga-bmi
+
+    spec:
+      containers:
+        - name: ngoga-bmi
+          image: ngoga-bmi:1.0
+          imagePullPolicy: IfNotPresent
+
+          ports:
+            - containerPort: 3001
